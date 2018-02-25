@@ -1,5 +1,3 @@
-# Testing API Calls
-
 It is important to QA your methods before submitting a PR. I recommend downloading an API development/testing tool, such as Postman.
 
 ## Logging In
